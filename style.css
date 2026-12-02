@@ -2,21 +2,38 @@ body {
   color: black;
   background-color: white;
   font-family: Arial;
+  line-height: 1.6;
+}
+h1, h2, h3 {
+  font-family: Arial;
+  line-height: 1.2;
+}
+p {
+  max-width: 100ch;
 }
 table {
   border-collapse: separate;
   border-spacing: 50px 0;
 }
+table:not([align]) {
+  border-collapse: collapse;
+}
+
+table:not([align]) :is(th, td) {
+  border-bottom: 1px solid #d5dbe2;
+  padding: 0.45rem 0.75rem;
+  vertical-align: top;
+}
 td {
   padding: 3px 0;
 }
 a:link{
-  color: #808080;
+  color: #28679d;
   text-decoration:none;
 }
 a:visited{
-  color: #808080;
+  color: #28679d;
 }
 a:hover{
-  color: #d3d3d3;
+  color: #984438;
 }
